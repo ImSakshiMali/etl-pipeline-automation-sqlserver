@@ -1,0 +1,4 @@
+ProductId|ProductName|Category|MRP
+1|Toothpaste|Personal Care|45.0
+2|Soap|Personal Care|20.0
+3|Shampoo|Personal Care|150.0

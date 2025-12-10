@@ -1,0 +1,15 @@
+database:
+  database: YOUR_DATABASE_NAME
+  driver: ODBC Driver 17 for SQL Server
+  password: YOUR_DB_PASSWORD
+  schema: dbo
+  server: YOUR_SERVER_NAME_OR_HOST,1433
+  staging_schema: staging
+  trusted_connection: false
+  username: YOUR_DB_USER
+etl:
+  batch_size: 1000
+  log_level: INFO
+paths:
+  incoming: data/incoming
+  processed: data/processed
